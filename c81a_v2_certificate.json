@@ -1,0 +1,93 @@
+{
+  "schema_version": 2,
+  "constant": "C_81a",
+  "constant_name": "Brun's Constant (Upper Bound)",
+  "reference_id": "Col2026-81a-v2",
+  "target_upper_bound": [4151, 2000],
+  "target_decimal_exact": "2.0755",
+  "external_inputs": {
+    "V": [43399, 1000],
+    "h": [35, 100],
+    "B_rem_upper": [184158884967281558953693, 100000000000000000000000],
+    "C_twin_upper": [1320324, 1000000],
+    "wheel_W": 105
+  },
+  "sieve_weight": {
+    "family": "coxian_3exp_survival",
+    "rates": [
+      [1, 1],
+      [3, 1],
+      [7, 1]
+    ],
+    "coefficients": [
+      [1, 8],
+      [25, 16],
+      [-11, 16]
+    ]
+  },
+  "parameters": {
+    "t": [456, 1000],
+    "a": [5665, 10000],
+    "B0": [12, 100],
+    "x0_b": [142, 100],
+    "x0_r": [110, 100],
+    "w0": [223, 10],
+    "P_lin": 150,
+    "P_a_w1": 30,
+    "P_a_w2": 30,
+    "P_d": 19,
+    "alpha_num": 7,
+    "alpha_den": 20,
+    "alpha_ev1_num": 3,
+    "alpha_ev1_den": 20,
+    "alpha_ev2_num": 3,
+    "alpha_ev2_den": 10,
+    "G_mid_max": 100,
+    "G_band2_max": 4000,
+    "M_ramp": 64,
+    "M_tail": 64,
+    "W_tail": [64, 1],
+    "t0": [1, 100],
+    "t_end": [6, 1],
+    "t_grid_num": 101,
+    "t_grid_den": 100,
+    "N_zeta": 100,
+    "P0_euler": 200,
+    "U_grid_panels": 128,
+    "U_grid_xmax": [4, 1]
+  },
+  "positive_control_col2026": {
+    "description": "Unmodified prior-record witness [Col2026-81a] Hypo(1, 5) < 415163/200000 = 2.075815",
+    "rates": [
+      [1, 1],
+      [5, 1]
+    ],
+    "coefficients": [
+      [5, 4],
+      [-1, 4]
+    ],
+    "t": [201, 1000],
+    "a": [5668, 10000],
+    "B0": [233, 1000],
+    "x0_b": [313, 100],
+    "x0_r": [227, 100],
+    "w0": [125, 12],
+    "target_upper_bound": [415163, 200000]
+  },
+  "positive_control_tir2026_v2": {
+    "description": "Unmodified single-exponential [Tir2026-81a-v2] witness Exp(1) < 2076042/1000000 = 2.076042",
+    "rates": [
+      [1, 1]
+    ],
+    "coefficients": [
+      [1, 1]
+    ],
+    "t": [237, 1000],
+    "a": [569, 1000],
+    "B0": [23, 100],
+    "x0_b": [31, 10],
+    "x0_r": [23, 10],
+    "w0": [125, 12],
+    "target_upper_bound": [2076042, 1000000]
+  }
+}

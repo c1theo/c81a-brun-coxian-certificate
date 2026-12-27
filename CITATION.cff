@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Coxian Heavy-Tail Survival Sieve and One-Sided Parity-Split Certificate for Brun's Constant Upper Bound C_81a < 4151/2000 = 2.0755"
+message: "If you use this certificate or independent zero-float verifiers, please cite this repository."
+type: software
+authors:
+  - family-names: Coleman
+    given-names: Theo
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/c1theo/c81a-brun-coxian-certificate"
+keywords:
+  - analytic-number-theory
+  - twin-primes
+  - bruns-constant
+  - explicit-formula
+  - interval-arithmetic
+  - computer-assisted-proof
